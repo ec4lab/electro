@@ -10,9 +10,12 @@ Se puede conectar 3.3v a 5V (a riesgo de no llegar a saturar el uno lógico), pe
 
 Los convertidores lógicos se pueden realizar directamente en el PCB, uno de los diseños más comunes es a partir del transistor MosFet BSS138 en su versión simple, o el encapsulado `SOT-363` BSS138DW que contiene dos unidades
 
-<a href="https://github.com/ec4lab/LandPage">
-  <img src="imagenes/bss138.png" alt="Modulo X3" width="600px" style="border-radius: 10px;"/>
-</a>
+<p align="center">
+  <a href="https://sites.google.com/view/ec4lab/inicio" target="_blank" rel="noopener noreferrer">
+    <img src="imagenes/bss138_ed.png" alt="Modulo X3"height=250/><br>
+  </a>
+  <sub>Convertidores Lógicos con transistores o IC</sub>
+</p>
 
 Recomendaciones al utilizar convertidores lógicos:
 
@@ -27,9 +30,12 @@ Existen en el mercado módulos, que muchas veces por su bajo costo y practicidad
 
 Convertidor lógico bidireccional de 8 canales
 
-<a href="https://github.com/ec4lab/LandPage">
-  <img src="imagenes/logic_level8.jpg" alt="Modulo X3" width="300px"style="border-radius: 10px;" />
-</a>
+<p align="center">
+  <a href="https://sites.google.com/view/ec4lab/inicio" target="_blank" rel="noopener noreferrer">
+    <img src="imagenes/logic_level8_ed.png" alt="Modulo X8" height=250/><br>
+  </a>
+  <sub>Modulo TXS0108E de 8 canales</sub>
+</p>
 
 Detalles técnicos
 
@@ -54,9 +60,12 @@ Detalles técnicos
 
 Convertidor lógico bidireccional de 4 canales, también existen [genéricos](<https://www.mercadolibre.com.ar/x3-modulo-adaptador-conversor-nivel-logico-5v-33v-i2c/p/MLA2098751110#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=71e7d079-14fc-467b-844f-121b9797ada0&wid=MLA1670702320&sid=search>)
 
-<a href="https://github.com/ec4lab/LandPage">
-  <img src="imagenes/logic_level4.png" alt="Modulo X3" width="300px"style="border-radius: 10px;" />
-</a>
+<p align="center">
+  <a href="https://sites.google.com/view/ec4lab/inicio" target="_blank" rel="noopener noreferrer">
+    <img src="imagenes/logic_level4_ed.png" alt="Modulo BOB-12009" height=250/><br>
+  </a>
+  <sub>Modulo BOB-12009 de 4 canales</sub>
+</p>
 
 Detalles técnicos
 
@@ -86,12 +95,10 @@ Ejemplo de comunicación entre Arduino y ESP32 [Aquí](<https://docs.cirkitdesig
 Son motores de 4 cables, no hay punto medio, son 2 bobinas conectadas de a pares.
 
 <p align="center">
-<a href="https://github.com/ec4lab/LandPage" target="_blank" rel="noopener noreferrer">
-    <img src="imagenes/Stepper_Bipolar.png" alt="System Monitor" width="300" border="none" style="border-radius: 10px;"/>
-</a>
-<figcaption align="center" style="margin-top: 0px; font-size: 14px; color: #555;">
-Esquema de un motor stepper Bipolar de 4 hilos
-</figcaption>
+  <a href="https://sites.google.com/view/ec4lab/inicio" target="_blank" rel="noopener noreferrer">
+    <img src="imagenes/Stepper_Bipolar_ed.png" alt="Esquema Motor Bipolar" height=350/><br>
+  </a>
+    <sub>Esquema de un motor stepper Bipolar de 4 hilos</sub>
 </p>
 
 #### Motor [EM-286 STH-039H112-06](<https://thborges.github.io/blog/3d/2020/05/19/epson-stepper-em-286-sth-39h112-06-reverse-engineered-specs.html>)
@@ -100,16 +107,16 @@ Es un motor paso a paso bipolar de 4 cables.
 
 <p align="center">
     <!-- Primera Imagen -->
-    <a href="https://github.com/ec4lab/LandPage" target="_blank" rel="noopener noreferrer">
-        <img src="imagenes/Stepper_EM-286.png" alt="Motor EM-286" height="200" border="none" style="margin-right: 10px;border-radius: 10px;"/>
+    <a href="https://sites.google.com/view/ec4lab/inicio" target="_blank" rel="noopener noreferrer">
+        <img src="imagenes/Stepper_EM-286_ed.png" alt="Motor EM-286" height=250/>
     </a>
     <!-- Segunda Imagen -->
     <a href="https://github.com/ec4lab/LandPage" target="_blank" rel="noopener noreferrer">
-        <img src="imagenes/Stepper_EM-286_bobinas.png" alt="Motor EM-286 Bobinado" height="200" border="none" style="border-radius: 10px;"/>
+        <img src="imagenes/Stepper_EM-286_bobinas_ed.png" alt="Motor EM-286 Bobinado" height=250/>
     </a>
-    <figcaption align="center" style="margin-top: 10px; font-size: 14px; color: #555;">
-        El motor EM-286 STH-039H112-06 y su esquema de bobinado
-    </figcaption>
+</p>
+<p align="center">
+    <sub>El motor EM-286 STH-039H112-06 y su esquema de bobinado</sub>
 </p>
 
 ### Controladores
@@ -134,19 +141,18 @@ Los más comunes son:
 |Rs típico|0.05, 0.1 o 0.2|0.1|
 |Fórmulas|I_max = Vref / ( 8 . Rs)|I_max = Vref / ( 5 . Rs)|
 ||Vref = I_max . 8 . Rs|Vref = I_max . 5 . R|
-|Imagen|<img src="imagenes/Stepper_A4988.png" height="120" alt="Motor" style="border-radius: 10px;"/>|<img src="imagenes/Stepper_DRV8825.png" height="120" alt="Motor" style="border-radius: 10px;"/>|
+|Imagen|<img src="imagenes/Stepper_A4988_ed.png" height="120" alt="A4988">|<img src="imagenes/Stepper_DRV8825_ed.png" height="120" alt="DRV8825">|
 
 ### Conexión básica DRV8825
 
 [Ref](<https://www.luisllamas.es/motores-paso-paso-arduino-driver-a4988-drv8825/>)  
 info detallada sobre el [pinout](<https://lastminuteengineers.com/drv8825-stepper-motor-driver-arduino-tutorial/>)
 
-<a href="https://github.com/ec4lab/LandPage" target="_blank" rel="noopener noreferrer">
-    <img src="imagenes/Stepper_DRV8825_conexion.png" alt="System Monitor" width="500" border="none" style="border-radius: 10px;"/>
-</a>
-<figcaption align="center" style="margin-top: 0px; font-size: 14px; color: #555;">
-Conexión típica DRV8824/25
-</figcaption>
+<p align="center">
+  <a href="https://sites.google.com/view/ec4lab/inicio" target="_blank" rel="noopener noreferrer">
+    <img src="imagenes/Stepper_DRV8825_conexion_ed.png" alt="Conexión típica DRV8824/25" height=250/><br>
+  </a>
+    <sub>Conexión típica DRV8824/25</sub>
 </p>
 
 ### Conexión básica A4988
@@ -154,12 +160,11 @@ Conexión típica DRV8824/25
 [Ref](<https://www.luisllamas.es/motores-paso-paso-arduino-driver-a4988-drv8825/>)  
 info detallada sobre el [pinout](<https://lastminuteengineers.com/a4988-stepper-motor-driver-arduino-tutorial/>)
 
-<a href="https://github.com/ec4lab/LandPage" target="_blank" rel="noopener noreferrer">
-    <img src="imagenes/Stepper_A4988_conexion.png" alt="System Monitor" width="500" border="none" style="border-radius: 10px;"/>
-</a>
-<figcaption align="center" style="margin-top: 0px; font-size: 14px; color: #555;">
-Conexión típica DRV8824/25
-</figcaption>
+<p align="center">
+  <a href="https://sites.google.com/view/ec4lab/inicio" target="_blank" rel="noopener noreferrer">
+    <img src="imagenes/Stepper_A4988_conexion_ed.png" alt="Conexión básica A4988" height=250/><br>
+  </a>
+    <sub>Conexión básica A4988</sub>
 </p>
 
 #### Pines
@@ -198,12 +203,10 @@ Dependiendo del fabricante el valor de Rs puede variar, se deben mirar directame
 En el caso de la placa A4988, se identifican como S1 y S2 o como R4 y R5
 
 <p align="center">
-<a href="https://github.com/ec4lab/LandPage" target="_blank" rel="noopener noreferrer">
-    <img src="imagenes/Stepper_A4988_RS.png" alt="System Monitor" width="300" border="none" style="border-radius: 10px;" />
-</a>
-<figcaption align="center" style="margin-top: 0px; font-size: 14px; color: #555;">
-Puntos de interés en la controladora A4988
-</figcaption>
+  <a href="https://sites.google.com/view/ec4lab/inicio" target="_blank" rel="noopener noreferrer">
+    <img src="imagenes/Stepper_A4988_RS_ed.png" alt="Conexión básica A4988" height=300/><br>
+  </a>
+    <sub>Puntos de interés en la controladora A4988</sub>
 </p>
 
 Las resistencias son de montaje superficial así que los valores están codificados:
@@ -243,12 +246,10 @@ La resolución con la que queremos que funcione el controlador se controla aplic
  de control de motor mediante PWM utiliza un amplificador operacional LM358, un MOSFET y un sistema de retroalimentación basado en la detección de corriente para aumentar automáticamente el ciclo de trabajo (duty cycle) de la señal PWM cuando el motor requiere más potencia, todo ello sin necesidad de un microcontrolador.
 
 <p align="center">
-<a href="https://github.com/ec4lab/LandPage" target="_blank" rel="noopener noreferrer">
-    <img src="imagenes/pwm_motor_control_1.webp" alt="Control PWM" width="300" border="none" style="border-radius: 10px; box-shadow: 0px 4px 30px rgba(100,100,100,0.5);"/>
-</a>
-<figcaption align="center" style="margin-top: 0px; font-size: 14px; color: #555;">
-Control PWM de motor con ajuste de corriente automático
-</figcaption>
+  <a href="https://sites.google.com/view/ec4lab/inicio" target="_blank" rel="noopener noreferrer">
+    <img src="imagenes/pwm_motor_control_1_ed.png" alt="Control PWM" height=350/><br>
+  </a>
+    <sub>Control PWM de motor con ajuste de corriente automático</sub>
 </p>
 
 ## Licencia de este repositorio
